@@ -5,18 +5,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Python checks
+      - uses: actions/setup-python@v5
+        if: hashFiles('requirements.txt', 'pyproject.toml') != ''
+        with: { python-version: "3.12" }
+      - name: Python – lint and your own tests (must pass)
         if: hashFiles('requirements.txt', 'pyproject.toml') != ''
         run: |
-          pip install -r requirements.txt pytest ruff 2>/dev/null || pip install pytest ruff
+          pip install -r requirements.txt pytest ruff
           ruff check --exclude tests/acceptance .
-          pytest -q
+          if ls tests/test_*.py >/dev/null 2>&1; then pytest -q --ignore=tests/acceptance; else echo "No unit tests of your own yet"; fi
+      - name: Python – acceptance tests (progress report, later days are expected to fail)
+        if: hashFiles('requirements.txt', 'pyproject.toml') != ''
+        continue-on-error: true
+        run: pytest -q -rN tests/acceptance || true
       - uses: actions/setup-java@v4
         if: hashFiles('pom.xml') != ''
-        with: { distribution: temurin, java-version: '17' }
-      - name: Java checks
+        with: { distribution: temurin, java-version: "17" }
+      - name: Java – build and your own tests (must pass)
         if: hashFiles('pom.xml') != ''
-        run: mvn -B -q test
+        run: mvn -B -q test -Dtest='!Acceptance*' -Dsurefire.failIfNoSpecifiedTests=false
+      - name: Java – acceptance tests (progress report)
+        if: hashFiles('pom.xml') != ''
+        continue-on-error: true
+        run: mvn -B -q test -Dtest='Acceptance*' -Dsurefire.failIfNoSpecifiedTests=false || true
       - name: Secret scan
         uses: gitleaks/gitleaks-action@v2
         env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
