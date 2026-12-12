@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python checks
+        if: hashFiles('requirements.txt', 'pyproject.toml') != ''
+        run: |
+          pip install -r requirements.txt pytest ruff 2>/dev/null || pip install pytest ruff
+          ruff check --exclude tests/acceptance .
+          pytest -q
+      - uses: actions/setup-java@v4
+        if: hashFiles('pom.xml') != ''
+        with: { distribution: temurin, java-version: '17' }
+      - name: Java checks
+        if: hashFiles('pom.xml') != ''
+        run: mvn -B -q test
+      - name: Secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
