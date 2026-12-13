@@ -91,6 +91,11 @@ def detect_stack(dest):
 def run_tests(dest, stack, day):
     """Returns dict with suite + acceptance results."""
     res = {"suite_rc": None, "passed": 0, "failed": 0, "acc_passed": 0, "acc_total": 0, "log": ""}
+    if stack == "python" and (dest / "requirements.txt").exists():
+        sh("python -m pip install -q -r requirements.txt", cwd=dest, timeout=900)
+    fe = dest / "frontend"
+    if day >= 2 and (fe / "package.json").exists():      # the Day 2 acceptance test runs the front-end suite
+        sh("npm ci --no-audit --no-fund || npm install --no-audit --no-fund", cwd=fe, timeout=900)
     if stack == "python":
         # acceptance tests for later days are not due yet, so leave them out of today's suite
         later = " ".join(f"--ignore={p.relative_to(dest)}" for p in (dest / "tests" / "acceptance").glob("test_day*.py")
@@ -119,6 +124,17 @@ def run_tests(dest, stack, day):
 
 
 def count_tests(dest, stack):
+    """Test names the learner added: tests that came with the starter (first commit) do not count."""
+    _, root = sh("git rev-list --max-parents=0 HEAD", cwd=dest)
+    root = root.strip().splitlines()[0] if root.strip() else ""
+    starter = []
+    if root:
+        _, files = sh(f"git ls-tree -r --name-only {root}", cwd=dest)
+        for path in files.splitlines():
+            if "acceptance" in path or not re.search(r"(test_\w+\.py|Test\.java)$", path):
+                continue
+            _, src = sh(f"git show {root}:{path}", cwd=dest)
+            starter += re.findall(r"def (test_\w+)" if path.endswith(".py") else r"void (\w+)\s*\(", src)
     names = []
     for f in dest.rglob("*"):
         if "acceptance" in f.parts or ".git" in f.parts:
@@ -127,6 +143,9 @@ def count_tests(dest, stack):
             names += re.findall(r"def (test_\w+)", f.read_text(errors="ignore"))
         if stack == "java" and f.suffix == ".java" and "test" in str(f).lower():
             names += re.findall(r"void (\w+)\s*\(", f.read_text(errors="ignore"))
+    for n in starter:
+        if n in names:
+            names.remove(n)
     edge = [n for n in names if re.search(r"invalid|edge|error|reject|negative|zero|empty|missing|bad|raises|boundary|limit|unauth", n, re.I)]
     return names, edge
 
@@ -138,15 +157,21 @@ def lint(dest, stack):
     return 0  # Java: Checkstyle runs in the learner's CI; count added when wired
 
 
-def secrets(dest):
+def secrets(dest, day=99):
+    """Secrets in the repo. The case-study starters seed one fake key as a Day 5 exercise: a key that was
+    already in the starter (first commit) is ignored before Day 5 and counted from Day 5 on."""
+    _, root = sh("git rev-list --max-parents=0 HEAD", cwd=dest)
+    root = root.strip().splitlines()[0] if root.strip() else ""
     hits = []
     for f in dest.rglob("*"):
-        if not f.is_file() or ".git" in f.parts or f.stat().st_size > 500_000:
+        if not f.is_file() or ".git" in f.parts or "node_modules" in f.parts or f.stat().st_size > 500_000:
             continue
         txt = f.read_text(errors="ignore")
-        for pat in SECRET_PATTERNS:
-            for m in re.finditer(pat, txt):
-                hits.append(f"{f.relative_to(dest)}: {m.group(0)[:12]}…")
+        found = [m.group(0) for pat in SECRET_PATTERNS for m in re.finditer(pat, txt)]
+        if found and root and day < 5:
+            _, original = sh(f"git show {root}:{f.relative_to(dest).as_posix()}", cwd=dest)
+            found = [x for x in found if x not in original]
+        hits += [f"{f.relative_to(dest)}: {x[:12]}…" for x in found]
     return hits
 
 
@@ -317,7 +342,7 @@ def main():
         t = run_tests(dest, stack, a.day)
         names, edge = count_tests(dest, stack)
         lint_n = lint(dest, stack)
-        sec = secrets(dest)
+        sec = secrets(dest, a.day)
         log = parse_ai_log(dest, a.day)
         note = end_of_day_note(dest, a.day)
         s, why = rule_scores(t, names, edge, lint_n, sec, commits, log, a.token_budget)
