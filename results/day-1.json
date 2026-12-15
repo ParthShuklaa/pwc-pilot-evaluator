@@ -1,0 +1,74 @@
+{
+  "day": 1,
+  "cutoff": "2026-12-15T17:15:00+05:30",
+  "generated_at": "2026-12-15T11:55:58+00:00",
+  "token_budget": 150000,
+  "rubric": {
+    "ai": [
+      "Prompt spec",
+      "Review of AI output",
+      "Loop control",
+      "Token efficiency",
+      "Tool choice"
+    ],
+    "eng": [
+      "Runs",
+      "Tests",
+      "Code quality",
+      "Git hygiene",
+      "Day's outcome"
+    ]
+  },
+  "learners": [
+    {
+      "learner_id": "L01",
+      "name": "Parth (sample learner)",
+      "stack": "Python",
+      "use_case": "Expense claims",
+      "repo": "https://github.com/ParthShuklaa/pwc-pilot-sample-learner",
+      "day": 1,
+      "cutoff": "2026-12-15T17:15:00+05:30",
+      "flags": [],
+      "commit": "a9f0283",
+      "commits_today": 1,
+      "tests": {
+        "passed": 5,
+        "failed": 0,
+        "acc_passed": 5,
+        "acc_total": 5
+      },
+      "lint_issues": 2,
+      "tokens": null,
+      "scores": {
+        "runs": 2,
+        "tests": 0,
+        "code_quality": 2,
+        "git_hygiene": 0,
+        "days_outcome": 2,
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0
+      },
+      "reasons": {
+        "runs": "All 5 tests pass",
+        "tests": "No tests of their own",
+        "code_quality": "No secrets, 2 lint issues",
+        "git_hygiene": "1 commit(s) today",
+        "days_outcome": "Acceptance 5/5",
+        "prompt_spec": "ai-log/day-1.md in a9f0283 is the unfilled template; Goal/Constraints/Acceptance blank, no spec evidence.",
+        "review_of_ai_output": "No rejected suggestions logged; DAY-1.md item 3 blank; no evidence AI output was reviewed.",
+        "loop_control": "Retries field blank in ai-log/day-1.md; no evidence of prompt reframing or loop handling.",
+        "token_efficiency": "Tokens used and Model(s) blank in ai-log/day-1.md and DAY-1.md; budget use unverifiable.",
+        "tool_choice": "Copilot/Claude Code lines empty in ai-log/day-1.md; tool use and reasons not evidenced."
+      },
+      "ai_score": 0,
+      "eng_score": 6,
+      "total": 6,
+      "source": "rules + Claude review",
+      "trainer_confirmed": false,
+      "end_of_day_note": "# Day N – end-of-day note\n1. What I built:\n2. What the AI did:\n3. One suggestion I rejected and why:\n4. Tokens used:\n5. What is blocked:\n"
+    }
+  ]
+}

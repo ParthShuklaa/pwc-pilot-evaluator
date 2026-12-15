@@ -1,0 +1,85 @@
+{
+  "latest_day": 1,
+  "batch_size": 1,
+  "kpis": {
+    "submitted": 1,
+    "at_L2_plus": 0,
+    "avg_today": 6.0,
+    "flags_today": 0,
+    "confirmed_today": 0
+  },
+  "criteria_avg_today": {
+    "prompt_spec": 0.0,
+    "review_of_ai_output": 0.0,
+    "loop_control": 0.0,
+    "token_efficiency": 0.0,
+    "tool_choice": 0.0,
+    "runs": 2.0,
+    "tests": 0.0,
+    "code_quality": 2.0,
+    "git_hygiene": 0.0,
+    "days_outcome": 2.0
+  },
+  "summary": [
+    {
+      "learner_id": "L01",
+      "name": "Parth (sample learner)",
+      "stack": "Python",
+      "use_case": "Expense claims",
+      "days": {
+        "1": 6
+      },
+      "points": 6,
+      "possible": 20,
+      "pct": 30,
+      "grade": "L1",
+      "weighted_daily": 1.8
+    }
+  ],
+  "rows": [
+    {
+      "day": 1,
+      "learner_id": "L01",
+      "name": "Parth (sample learner)",
+      "ai": 0,
+      "eng": 6,
+      "total": 6,
+      "confirmed": false,
+      "commit": "a9f0283",
+      "tests": {
+        "passed": 5,
+        "failed": 0,
+        "acc_passed": 5,
+        "acc_total": 5
+      },
+      "tokens": null,
+      "flags": [],
+      "scores": {
+        "runs": 2,
+        "tests": 0,
+        "code_quality": 2,
+        "git_hygiene": 0,
+        "days_outcome": 2,
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0
+      },
+      "reasons": {
+        "runs": "All 5 tests pass",
+        "tests": "No tests of their own",
+        "code_quality": "No secrets, 2 lint issues",
+        "git_hygiene": "1 commit(s) today",
+        "days_outcome": "Acceptance 5/5",
+        "prompt_spec": "ai-log/day-1.md in a9f0283 is the unfilled template; Goal/Constraints/Acceptance blank, no spec evidence.",
+        "review_of_ai_output": "No rejected suggestions logged; DAY-1.md item 3 blank; no evidence AI output was reviewed.",
+        "loop_control": "Retries field blank in ai-log/day-1.md; no evidence of prompt reframing or loop handling.",
+        "token_efficiency": "Tokens used and Model(s) blank in ai-log/day-1.md and DAY-1.md; budget use unverifiable.",
+        "tool_choice": "Copilot/Claude Code lines empty in ai-log/day-1.md; tool use and reasons not evidenced."
+      },
+      "source": "rules + Claude review",
+      "repo": "https://github.com/ParthShuklaa/pwc-pilot-sample-learner"
+    }
+  ]
+}

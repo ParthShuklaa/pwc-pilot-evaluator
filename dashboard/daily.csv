@@ -1,0 +1,2 @@
+day,learner_id,name,use_case,ai,eng,total,confirmed,tests_passed,tests_failed,acceptance,tokens,commit,flags,scored_by
+1,L01,Parth (sample learner),Expense claims,0,6,6,no,5,0,5/5,,a9f0283,,rules + Claude review

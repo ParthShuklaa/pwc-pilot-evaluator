@@ -1,0 +1,11 @@
+day,learner_id,name,area,criterion,score,reason
+1,L01,Parth (sample learner),AI fluency,Prompt spec,0,"ai-log/day-1.md in a9f0283 is the unfilled template; Goal/Constraints/Acceptance blank, no spec evidence."
+1,L01,Parth (sample learner),AI fluency,Review of AI output,0,No rejected suggestions logged; DAY-1.md item 3 blank; no evidence AI output was reviewed.
+1,L01,Parth (sample learner),AI fluency,Loop control,0,Retries field blank in ai-log/day-1.md; no evidence of prompt reframing or loop handling.
+1,L01,Parth (sample learner),AI fluency,Token efficiency,0,Tokens used and Model(s) blank in ai-log/day-1.md and DAY-1.md; budget use unverifiable.
+1,L01,Parth (sample learner),AI fluency,Tool choice,0,Copilot/Claude Code lines empty in ai-log/day-1.md; tool use and reasons not evidenced.
+1,L01,Parth (sample learner),Engineering,Runs,2,All 5 tests pass
+1,L01,Parth (sample learner),Engineering,Tests,0,No tests of their own
+1,L01,Parth (sample learner),Engineering,Code quality,2,"No secrets, 2 lint issues"
+1,L01,Parth (sample learner),Engineering,Git hygiene,0,1 commit(s) today
+1,L01,Parth (sample learner),Engineering,Day's outcome,2,Acceptance 5/5
