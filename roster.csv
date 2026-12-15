@@ -1,2 +1,9 @@
 learner_id,name,stack,use_case,repo,branch
-L01,Parth (sample learner),Python,Expense claims,https://github.com/ParthShuklaa/pwc-pilot-sample-learner,main
+L02,Prakhar,Python,EXP-01 Expense claims,https://github.com/nuveprogithub1797265522673_Nuvepro/pwc-pilot-sample-learner,day1-prakhar
+L03,Harshit,Python,EXP-01 Expense claims,https://github.com/nuveprogithub1796465766206_Nuvepro/harshit-fullstack,main
+L04,Anant,Python,EXP-01 Expense claims,https://github.com/nuveprogithub1797265529537_Nuvepro/pwc-pilot-sample-learner,main
+L05,Itish,Python,EXP-01 Expense claims,https://github.com/nuveprogithub1796465774067_Nuvepro/itish_fullstack,main
+L06,Sachin,Python,EXP-01 Expense claims,https://github.com/nuveprogithub1796465760348_Nuvepro/sach-test,main
+L07,Saikat Paul,Python,EXP-01 Expense claims,https://github.com/CA1792639860887_Nuvepro/pilot_sampler_runner_saikat,main
+L08,Yamini Pancheti,Python,EXP-01 Expense claims,https://github.com/nuveprogithub1797265515463_Nuvepro/Yamini_Fullstack_Test,main
+L09,Koushik,Python,EXP-01 Expense claims,https://github.com/nuveprogithub1797265532221_Nuvepro/learning,main
