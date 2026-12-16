@@ -220,16 +220,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/nuveprogithub1797265522673_Nuvepro/pwc-pilot-sample-learner"
@@ -261,16 +261,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/nuveprogithub1796465766206_Nuvepro/harshit-fullstack"
@@ -302,16 +302,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/nuveprogithub1797265529537_Nuvepro/pwc-pilot-sample-learner"
@@ -343,16 +343,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/nuveprogithub1796465774067_Nuvepro/itish_fullstack"
@@ -384,16 +384,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/nuveprogithub1796465760348_Nuvepro/sach-test"
@@ -425,16 +425,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/CA1792639860887_Nuvepro/pilot_sampler_runner_saikat"
@@ -466,16 +466,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/nuveprogithub1797265515463_Nuvepro/Yamini_Fullstack_Test"
@@ -507,16 +507,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "runs": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "tests": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled",
+        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled"
       },
       "source": "rules",
       "repo": "https://github.com/nuveprogithub1797265532221_Nuvepro/learning"
