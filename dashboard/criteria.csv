@@ -89,3 +89,83 @@ day,learner_id,name,area,criterion,score,reason
 2,L09,Koushik,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled
 2,L09,Koushik,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled
 2,L09,Koushik,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': terminal prompts disabled
+3,L02,Prakhar,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L02,Prakhar,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L03,Harshit,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L04,Anant,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L05,Itish,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L06,Sachin,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L07,Saikat Paul,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L08,Yamini Pancheti,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,AI fluency,Prompt spec,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,AI fluency,Review of AI output,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,AI fluency,Loop control,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,AI fluency,Token efficiency,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,AI fluency,Tool choice,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,Engineering,Runs,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,Engineering,Tests,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,Engineering,Code quality,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,Engineering,Git hygiene,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
+3,L09,Koushik,Engineering,Day's outcome,0,clone failed: fatal: could not read Username for 'https://github.com': No such device or address
