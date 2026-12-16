@@ -1,2 +1,10 @@
 day,learner_id,name,use_case,ai,eng,total,confirmed,tests_passed,tests_failed,acceptance,tokens,commit,flags,scored_by
 1,L01,Parth (sample learner),Expense claims,0,6,6,no,5,0,5/5,,a9f0283,,rules + Claude review
+2,L02,Prakhar,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
+2,L03,Harshit,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
+2,L04,Anant,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
+2,L05,Itish,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
+2,L06,Sachin,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
+2,L07,Saikat Paul,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
+2,L08,Yamini Pancheti,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
+2,L09,Koushik,EXP-01 Expense claims,0,0,0,no,0,0,0/0,,,Repo not reachable,rules
