@@ -266,7 +266,7 @@ def end_of_day_note(dest, day):
     log = dest / "progress" / "DAILY_LOG.md"   # capstone forks keep one log, a section per day
     if log.exists():
         m = re.search(rf"##\s*Day {day}\b.*?(?=\n##\s*Day |\Z)", log.read_text(errors="ignore"), re.S)
-        if m and re.search(r"- Done:\s*\S", m.group(0)):
+        if m and re.search(r"- Done:[ \t]*\S", m.group(0)):
             return m.group(0)[:3000]
     return None
 
