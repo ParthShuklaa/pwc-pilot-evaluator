@@ -1,7 +1,7 @@
 {
   "day": 3,
   "cutoff": "2026-12-17T17:15:00+05:30",
-  "generated_at": "2026-12-16T20:26:56+00:00",
+  "generated_at": "2026-12-17T17:21:15+00:00",
   "token_budget": 150000,
   "rubric": {
     "ai": [
@@ -22,14 +22,14 @@
   "learners": [
     {
       "learner_id": "L02",
-      "name": "Prakhar",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/nuveprogithub1797265522673_Nuvepro/pwc-pilot-sample-learner",
+      "name": "Anant Srivastava",
+      "stack": "capstone",
+      "use_case": "audit-evidence",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -45,16 +45,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
@@ -63,14 +63,14 @@
     },
     {
       "learner_id": "L03",
-      "name": "Harshit",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/nuveprogithub1796465766206_Nuvepro/harshit-fullstack",
+      "name": "Harshit Srivastava",
+      "stack": "capstone",
+      "use_case": "expense-policy",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -86,16 +86,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
@@ -104,14 +104,14 @@
     },
     {
       "learner_id": "L04",
-      "name": "Anant",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/nuveprogithub1797265529537_Nuvepro/pwc-pilot-sample-learner",
+      "name": "Itish",
+      "stack": "capstone",
+      "use_case": "vendor-onboarding",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -127,16 +127,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
@@ -145,14 +145,14 @@
     },
     {
       "learner_id": "L05",
-      "name": "Itish",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/nuveprogithub1796465774067_Nuvepro/itish_fullstack",
+      "name": "Koushik Chattaraj",
+      "stack": "capstone",
+      "use_case": "it-service-desk",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -168,16 +168,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
@@ -186,14 +186,14 @@
     },
     {
       "learner_id": "L06",
-      "name": "Sachin",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/nuveprogithub1796465760348_Nuvepro/sach-test",
+      "name": "Prakhar Gupta",
+      "stack": "capstone",
+      "use_case": "contract-clause-risk",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -209,16 +209,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
@@ -227,14 +227,14 @@
     },
     {
       "learner_id": "L07",
-      "name": "Saikat Paul",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/CA1792639860887_Nuvepro/pilot_sampler_runner_saikat",
+      "name": "Sachin",
+      "stack": "capstone",
+      "use_case": "hr-policy-leave",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -250,16 +250,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
@@ -268,14 +268,14 @@
     },
     {
       "learner_id": "L08",
-      "name": "Yamini Pancheti",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/nuveprogithub1797265515463_Nuvepro/Yamini_Fullstack_Test",
+      "name": "Saikat Paul",
+      "stack": "capstone",
+      "use_case": "cloud-cost",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -291,16 +291,16 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
@@ -309,14 +309,14 @@
     },
     {
       "learner_id": "L09",
-      "name": "Koushik",
-      "stack": "Python",
-      "use_case": "EXP-01 Expense claims",
-      "repo": "https://github.com/nuveprogithub1797265532221_Nuvepro/learning",
+      "name": "Yamini",
+      "stack": "capstone",
+      "use_case": "regulatory-tracker",
+      "repo": "",
       "day": 3,
       "cutoff": "2026-12-17T17:15:00+05:30",
       "flags": [
-        "Repo not reachable"
+        "No fork yet"
       ],
       "commit": null,
       "scores": {
@@ -332,16 +332,98 @@
         "days_outcome": 0
       },
       "reasons": {
-        "prompt_spec": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "review_of_ai_output": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "loop_control": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "token_efficiency": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tool_choice": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "runs": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "tests": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "code_quality": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "git_hygiene": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address",
-        "days_outcome": "clone failed: fatal: could not read Username for 'https://github.com': No such device or address"
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L10",
+      "name": "Soumodeep Das",
+      "stack": "capstone",
+      "use_case": "sales-proposal",
+      "repo": "",
+      "day": 3,
+      "cutoff": "2026-12-17T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L11",
+      "name": "Tarun",
+      "stack": "capstone",
+      "use_case": "incident-postmortem",
+      "repo": "",
+      "day": 3,
+      "cutoff": "2026-12-17T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
       },
       "ai_score": 0,
       "eng_score": 0,
