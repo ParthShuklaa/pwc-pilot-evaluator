@@ -36,6 +36,18 @@ SECRET_PATTERNS = [
     r"ghp_[A-Za-z0-9]{30,}",                               # GitHub token
 ]
 SRC_EXT = {".py", ".java", ".js", ".ts", ".tsx", ".jsx"}
+UPSTREAM = os.environ.get("CAPSTONE_UPSTREAM", "https://github.com/ParthShuklaa/pwc-capstone-learner.git")
+
+
+def is_capstone(dest):
+    """A fork of the capstone repo: day-wise checks live in progress/checks.yaml."""
+    return (dest / "progress" / "checks.yaml").exists() and (dest / "tools" / "check_progress.py").exists()
+
+
+def upstream_ref(dest):
+    """Fetch the course repo's main into the learner clone, so boilerplate is never counted as theirs."""
+    rc, _ = sh(f'git fetch --quiet "{UPSTREAM}" main:refs/remotes/upstream/main', cwd=dest, timeout=300)
+    return "upstream/main" if rc == 0 else None
 
 
 def sh(cmd, cwd=None, timeout=600):
@@ -46,6 +58,8 @@ def sh(cmd, cwd=None, timeout=600):
 # ---------------------------------------------------------------- repo access
 def checkout_at_cutoff(repo, branch, cutoff_iso, dest):
     """Clone (or copy a local repo) and check out the last commit before the cut-off."""
+    if not repo:
+        return None, "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
     if dest.exists():
         shutil.rmtree(dest)
     rc, out = sh(f'git clone --quiet --branch {branch} "{repo}" "{dest}"')
@@ -61,7 +75,10 @@ def checkout_at_cutoff(repo, branch, cutoff_iso, dest):
 
 def commits_on_day(dest, day_start_iso, cutoff_iso):
     fmt = "%H|%cI|%s"
-    rc, out = sh(f'git log --since="{day_start_iso}" --before="{cutoff_iso}" --format="{fmt}"', cwd=dest)
+    mine = ""
+    if is_capstone(dest) and upstream_ref(dest):
+        mine = "HEAD ^upstream/main"   # the learner's own commits only, not the course repo's
+    rc, out = sh(f'git log {mine} --since="{day_start_iso}" --before="{cutoff_iso}" --format="{fmt}"', cwd=dest)
     rows = []
     for line in out.strip().splitlines():
         if line.count("|") >= 2:
@@ -91,6 +108,8 @@ def detect_stack(dest):
 def run_tests(dest, stack, day):
     """Returns dict with suite + acceptance results."""
     res = {"suite_rc": None, "passed": 0, "failed": 0, "acc_passed": 0, "acc_total": 0, "log": ""}
+    if is_capstone(dest):
+        return run_capstone_checks(dest, day, res)
     if stack == "python" and (dest / "requirements.txt").exists():
         sh("python -m pip install -q -r requirements.txt", cwd=dest, timeout=900)
     fe = dest / "frontend"
@@ -123,6 +142,29 @@ def run_tests(dest, stack, day):
     return res
 
 
+def run_capstone_checks(dest, day, res):
+    """Run the learner's own day checks (tools/check_progress.py) and read progress/status.json.
+    Automated checks count as the suite and as the day's acceptance; reviewer checks are left to the review."""
+    sh("python -m pip install -q -r agent-service/requirements.txt pyyaml", cwd=dest, timeout=900)
+    for js in ("api", "web"):
+        if (dest / js / "package.json").exists():
+            sh("npm ci --no-audit --no-fund --prefer-offline || npm install --no-audit --no-fund --prefer-offline", cwd=dest / js, timeout=900)
+    rc, out = sh(f"python tools/check_progress.py --day {day}", cwd=dest, timeout=900)
+    res["log"] = out[-3000:]
+    try:
+        d = json.loads((dest / "progress" / "status.json").read_text())["days"][0]
+    except Exception:
+        res["suite_rc"] = rc or 1
+        return res
+    auto = [c for c in d["checks"] if c["kind"] == "automated"]
+    res["passed"] = sum(c["status"] == "pass" for c in auto)
+    res["failed"] = len(auto) - res["passed"]
+    res["acc_passed"], res["acc_total"] = res["passed"], len(auto)
+    res["suite_rc"] = 0 if auto and res["failed"] == 0 else 1
+    res["checks"] = [{"n": c["n"], "kind": c["kind"], "check": c["check"], "status": c["status"], "note": c.get("note", "")} for c in d["checks"]]
+    return res
+
+
 def count_tests(dest, stack):
     """Test names the learner added: tests that came with the starter (first commit) do not count."""
     _, root = sh("git rev-list --max-parents=0 HEAD", cwd=dest)
@@ -135,9 +177,16 @@ def count_tests(dest, stack):
                 continue
             _, src = sh(f"git show {root}:{path}", cwd=dest)
             starter += re.findall(r"def (test_\w+)" if path.endswith(".py") else r"void (\w+)\s*\(", src)
+    up = upstream_ref(dest) if is_capstone(dest) else None
+    if up:   # a fork: every test that ships with the course repo is boilerplate, whatever day it arrived
+        _, files = sh(f"git ls-tree -r --name-only {up}", cwd=dest)
+        for path in files.splitlines():
+            if re.search(r"(test_\w+\.py)$", path):
+                _, src = sh(f"git show {up}:{path}", cwd=dest)
+                starter += re.findall(r"def (test_\w+)", src)
     names = []
     for f in dest.rglob("*"):
-        if "acceptance" in f.parts or ".git" in f.parts:
+        if "acceptance" in f.parts or ".git" in f.parts or "node_modules" in f.parts:
             continue
         if stack == "python" and f.suffix == ".py" and f.name.startswith("test_"):
             names += re.findall(r"def (test_\w+)", f.read_text(errors="ignore"))
@@ -151,6 +200,13 @@ def count_tests(dest, stack):
 
 
 def lint(dest, stack):
+    if is_capstone(dest) and upstream_ref(dest):   # only files the learner changed, not the boilerplate
+        _, changed = sh("git diff --name-only --diff-filter=AM upstream/main HEAD -- '*.py'", cwd=dest)
+        files = " ".join(f'"{f}"' for f in changed.split() if (dest / f).exists())
+        if not files:
+            return 0
+        rc, out = sh(f"ruff check --quiet --output-format concise {files}", cwd=dest)
+        return len([l for l in out.splitlines() if re.match(r".+:\d+:\d+:", l)])
     if stack == "python":
         rc, out = sh("ruff check --quiet --output-format concise --exclude tests/acceptance .", cwd=dest)
         return len([l for l in out.splitlines() if re.match(r".+:\d+:\d+:", l)])
@@ -205,7 +261,14 @@ def parse_ai_log(dest, day):
 
 def end_of_day_note(dest, day):
     p = dest / f"DAY-{day}.md"
-    return p.read_text(errors="ignore")[:3000] if p.exists() else None
+    if p.exists():
+        return p.read_text(errors="ignore")[:3000]
+    log = dest / "progress" / "DAILY_LOG.md"   # capstone forks keep one log, a section per day
+    if log.exists():
+        m = re.search(rf"##\s*Day {day}\b.*?(?=\n##\s*Day |\Z)", log.read_text(errors="ignore"), re.S)
+        if m and re.search(r"- Done:\s*\S", m.group(0)):
+            return m.group(0)[:3000]
+    return None
 
 
 def source_fingerprint(dest):
@@ -213,6 +276,8 @@ def source_fingerprint(dest):
     (the repo's first commit), so shared starter code does not count as copying."""
     _, root = sh("git rev-list --max-parents=0 HEAD", cwd=dest)
     root = root.strip().splitlines()[0] if root.strip() else ""
+    if is_capstone(dest):
+        root = upstream_ref(dest) or root    # compare with today's boilerplate, not the first commit
     globs = " ".join(f"'*{e}'" for e in SRC_EXT)
     _, diff = sh(f"git diff {root}..HEAD -- {globs} ':(exclude)tests/acceptance/*'", cwd=dest)
     added = [l[1:] for l in diff.splitlines() if l.startswith("+") and not l.startswith("+++")]
@@ -335,7 +400,7 @@ def main():
             rec.update({"commit": None, "scores": {k: 0 for g in RUBRIC.values() for k in g},
                         "reasons": {k: err for g in RUBRIC.values() for k in g},
                         "ai_score": 0, "eng_score": 0, "total": 0, "source": "rules"})
-            rec["flags"].append("No commit by cut-off" if "cut-off" in err else "Repo not reachable")
+            rec["flags"].append("No commit by cut-off" if "cut-off" in err else ("No fork yet" if "no fork" in err else "Repo not reachable"))
             results.append(rec); continue
         stack = detect_stack(dest)
         commits = commits_on_day(dest, day_start, a.cutoff)
@@ -368,10 +433,11 @@ def main():
         if sec:
             rec["flags"].append("Secret in code")
         if note is None:
-            rec["flags"].append(f"DAY-{a.day}.md missing")
+            rec["flags"].append(f"Day {a.day} log missing (progress/DAILY_LOG.md)" if is_capstone(dest) else f"DAY-{a.day}.md missing")
         if log and log["tokens"] and log["tokens"] > 0.75 * a.token_budget:
             rec["flags"].append(f"Tokens at {round(100*log['tokens']/a.token_budget)}% of daily budget")
         rec.update({"commit": sha[:7], "commits_today": len(commits), "tests": {k: t[k] for k in ("passed", "failed", "acc_passed", "acc_total")},
+                    "day_checks": t.get("checks"),
                     "lint_issues": lint_n, "tokens": log["tokens"] if log else None,
                     "scores": s, "reasons": why, "ai_score": ai, "eng_score": eng, "total": ai + eng,
                     "source": source, "trainer_confirmed": False, "end_of_day_note": note})
