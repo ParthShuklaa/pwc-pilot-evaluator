@@ -38,11 +38,12 @@ def main():
     a = ap.parse_args()
 
     learners = list(csv.DictReader(open(a.learners)))
+    by_user = {l["github_username"].lower(): l["learner_id"] for l in learners if l.get("github_username")}
     found = {}
     for f in list_forks(a.upstream):
         m = re.fullmatch(r"pwc-(l\d{2})", f["name"].lower())
-        if m:
-            lid = m.group(1).upper()
+        lid = m.group(1).upper() if m else by_user.get(f["owner"]["login"].lower())  # any fork name works for a known user
+        if lid:
             # several forks with the same name: keep the most recently pushed one
             if lid not in found or f["pushed_at"] > found[lid]["pushed_at"]:
                 found[lid] = {"repo": f["clone_url"], "branch": f.get("default_branch") or "main", "pushed_at": f["pushed_at"]}
