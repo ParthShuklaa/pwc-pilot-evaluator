@@ -1,0 +1,434 @@
+{
+  "day": 8,
+  "cutoff": "2026-12-23T17:15:00+05:30",
+  "generated_at": "2026-12-23T18:15:58+00:00",
+  "token_budget": 150000,
+  "rubric": {
+    "ai": [
+      "Prompt spec",
+      "Review of AI output",
+      "Loop control",
+      "Token efficiency",
+      "Tool choice"
+    ],
+    "eng": [
+      "Runs",
+      "Tests",
+      "Code quality",
+      "Git hygiene",
+      "Day's outcome"
+    ]
+  },
+  "learners": [
+    {
+      "learner_id": "L02",
+      "name": "Anant Srivastava",
+      "stack": "capstone",
+      "use_case": "audit-evidence",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L03",
+      "name": "Harshit Srivastava",
+      "stack": "capstone",
+      "use_case": "expense-policy",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L04",
+      "name": "Itish",
+      "stack": "capstone",
+      "use_case": "vendor-onboarding",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L05",
+      "name": "Koushik Chattaraj",
+      "stack": "capstone",
+      "use_case": "it-service-desk",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L06",
+      "name": "Prakhar Gupta",
+      "stack": "capstone",
+      "use_case": "contract-clause-risk",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L07",
+      "name": "Sachin",
+      "stack": "capstone",
+      "use_case": "hr-policy-leave",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L08",
+      "name": "Saikat Paul",
+      "stack": "capstone",
+      "use_case": "cloud-cost",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L09",
+      "name": "Yamini",
+      "stack": "capstone",
+      "use_case": "regulatory-tracker",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L10",
+      "name": "Soumodeep Das",
+      "stack": "capstone",
+      "use_case": "sales-proposal",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    },
+    {
+      "learner_id": "L11",
+      "name": "Tarun",
+      "stack": "capstone",
+      "use_case": "incident-postmortem",
+      "repo": "",
+      "day": 8,
+      "cutoff": "2026-12-23T17:15:00+05:30",
+      "flags": [
+        "No fork yet"
+      ],
+      "commit": null,
+      "scores": {
+        "prompt_spec": 0,
+        "review_of_ai_output": 0,
+        "loop_control": 0,
+        "token_efficiency": 0,
+        "tool_choice": 0,
+        "runs": 0,
+        "tests": 0,
+        "code_quality": 0,
+        "git_hygiene": 0,
+        "days_outcome": 0
+      },
+      "reasons": {
+        "prompt_spec": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "review_of_ai_output": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "loop_control": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "token_efficiency": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tool_choice": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "runs": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "tests": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "code_quality": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "git_hygiene": "no fork yet (fork pwc-capstone-learner as pwc-l0X)",
+        "days_outcome": "no fork yet (fork pwc-capstone-learner as pwc-l0X)"
+      },
+      "ai_score": 0,
+      "eng_score": 0,
+      "total": 0,
+      "source": "rules"
+    }
+  ]
+}
